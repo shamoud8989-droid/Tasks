@@ -1,0 +1,6 @@
+{
+  "name": "متعقب المهام",
+  "description": "تطبيق لتعقب وإحصاء تنفيذ المهام اليومية بالتفصيل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
